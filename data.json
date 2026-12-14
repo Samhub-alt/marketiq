@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "13/12/2026, 12:39:16 PM IST",
-  "fetchedAtISO": "2026-12-13T07:09:16.195247+00:00",
+  "fetchedAt": "14/12/2026, 08:17:05 AM IST",
+  "fetchedAtISO": "2026-12-14T02:47:05.372967+00:00",
   "marketStatus": "Closed",
   "totalStocks": 208,
   "stocks": [
@@ -4741,7 +4741,7 @@
       "qCandle": "Bearish Marubozu",
       "trend": 0,
       "near52w": false,
-      "hi52": 1763.84,
+      "hi52": 1763.85,
       "rsi": 42.1,
       "atr": 24.26,
       "ma20": 1246.54,
