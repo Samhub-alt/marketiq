@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "19/12/2026, 09:40:06 PM IST",
-  "fetchedAtISO": "2026-12-19T16:10:06.617102+00:00",
+  "fetchedAt": "20/12/2026, 02:10:04 AM IST",
+  "fetchedAtISO": "2026-12-19T20:40:04.253740+00:00",
   "marketStatus": "Closed",
   "totalStocks": 208,
   "stocks": [
@@ -2695,7 +2695,7 @@
       "qCandle": "Hammer",
       "trend": 1,
       "near52w": false,
-      "hi52": 155107.54,
+      "hi52": 155107.56,
       "rsi": 44.8,
       "atr": 1815.71,
       "ma20": 129966.0,
@@ -5698,7 +5698,7 @@
       "qCandle": "Bearish Marubozu",
       "trend": 0,
       "near52w": false,
-      "hi52": 1763.84,
+      "hi52": 1763.85,
       "rsi": 31.6,
       "atr": 21.76,
       "ma20": 1241.31,
