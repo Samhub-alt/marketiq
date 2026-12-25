@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "25/12/2026, 03:20:30 PM IST",
-  "fetchedAtISO": "2026-12-25T09:50:30.174011+00:00",
-  "marketStatus": "Open",
+  "fetchedAt": "25/12/2026, 10:31:21 PM IST",
+  "fetchedAtISO": "2026-12-25T17:01:21.320459+00:00",
+  "marketStatus": "Closed",
   "totalStocks": 208,
   "stocks": [
     {
@@ -1276,7 +1276,7 @@
       "qCandle": "Bullish Candle",
       "trend": 2,
       "near52w": false,
-      "hi52": 154927.87,
+      "hi52": 154927.86,
       "rsi": 58.9,
       "atr": 1626.43,
       "ma20": 130110.25,
@@ -6391,7 +6391,7 @@
       "qCandle": "Bearish Candle",
       "trend": 0,
       "near52w": false,
-      "hi52": 1763.84,
+      "hi52": 1763.85,
       "rsi": 23.6,
       "atr": 25.39,
       "ma20": 1225.85,
