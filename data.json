@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "27/12/2026, 08:36:42 AM IST",
-  "fetchedAtISO": "2026-12-27T03:06:42.632387+00:00",
+  "fetchedAt": "27/12/2026, 05:45:52 PM IST",
+  "fetchedAtISO": "2026-12-27T12:15:52.120842+00:00",
   "marketStatus": "Closed",
   "totalStocks": 208,
   "stocks": [
@@ -6391,7 +6391,7 @@
       "qCandle": "Bearish Candle",
       "trend": 0,
       "near52w": false,
-      "hi52": 1763.85,
+      "hi52": 1763.84,
       "rsi": 23.6,
       "atr": 25.39,
       "ma20": 1225.85,
